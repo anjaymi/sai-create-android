@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.340",
-  "versionCode": 340,
+  "versionName": "1.0.341",
+  "versionCode": 341,
   "packageName": "dev.saicanvas.preview",
   "abi": "arm64-v8a",
   "minAndroidSdk": 24,
-  "publishedAt": "2026-12-09T13:55:00+08:00",
-  "downloadUrl": "https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.340/SAI-Create-Android-1.0.340-arm64.apk",
+  "publishedAt": "2026-12-09T15:20:00+08:00",
+  "downloadUrl": "https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.341/SAI-Create-Android-1.0.341-arm64.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.340/SAI-Create-Android-1.0.340-arm64.apk"
+    "https://ghfast.top/https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.341/SAI-Create-Android-1.0.341-arm64.apk"
   ],
-  "size": 44843793,
-  "sha256": "3154037251b1a8115dd0db8077a48725f57b5415cf602590afa5b5c3c4ccfbf3",
-  "changelog": "1. 将 NAI4 · NovelAI 与 Stable Diffusion WebUI 彻底分离为外置加密插件包（.saiext），主程序不再内置 AI 插件与画师词库。\n2. 插件中心新增「外置扩展」凭码下载流程（现代模式与经典模式均支持），自动完成 SHA-256 校验、解密安装与画师词库释放；卸载插件时自动清理关联资源。\n3. 移除主菜单与简约模式工具栏中的默认静态 NAI4 入口，旧版遗留内置 AI 配置升级后自动忽略。\n4. 已通过 Android 16KB 页对齐与零内置 NAI4 资源核验。"
+  "size": 44843861,
+  "sha256": "75cf9177b9698d053e4aaf8f948bc4d032022716cca5a640fd2108a381869591",
+  "changelog": "1. 更新弹窗新增「忽略此版本」按钮与可滚动「更新说明」卡片，并显示安装包大小。\n2. 新增非打扰更新提醒：启动避让或点击「稍后」后，画廊顶部栏显示「新版本」入口，设置图标显示红点、设置「备份恢复」栏显示「新」徽标。\n3. 包含 1.0.340 外置加密 AI 插件（NAI4 / SD WebUI 凭码下载，主包 0 内置 AI 资源）。"
 }
