@@ -1,15 +1,14 @@
 {
-    "versionName":  "1.0.339",
-    "versionCode":  339,
-    "packageName":  "dev.saicanvas.preview",
+    "version":  "1.0.340",
+    "versionCode":  340,
+    "minSdk":  26,
     "abi":  "arm64-v8a",
-    "minAndroidSdk":  24,
-    "publishedAt":  "2026-12-09T13:18:00+08:00",
-    "downloadUrl":  "https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.339/SAI-Create-Android-1.0.339-arm64.apk",
+    "downloadUrl":  "https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.340/SAI-Create-Android-1.0.340-arm64.apk",
     "mirrorUrls":  [
-                       "https://ghfast.top/https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.339/SAI-Create-Android-1.0.339-arm64.apk"
+                       "https://ghfast.top/https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.340/SAI-Create-Android-1.0.340-arm64.apk"
                    ],
-    "size":  44843657,
-    "sha256":  "d7bc680372c391c09644a7dc46a78759bc0faeb7c32ae2e6e78489f486826b4b",
-    "changelog":  "1. 新增应用内自动检查更新（设置 -\u003e 备份恢复 -\u003e 应用更新，支持 SHA-256 校验与一键唤起系统覆盖安装）\n2. 新增 400ms 方案 B 开屏动效与 Android 12+ 深浅色自适应启动底图\n3. 修复 Android 11+ 启动全屏空指针闪退"
+    "size":  44843793,
+    "sha256":  "3154037251b1a8115dd0db8077a48725f57b5415cf602590afa5b5c3c4ccfbf3",
+    "publishedAt":  "2026-12-09T05:42:21Z",
+    "notes":  "1.0.340 (340)：将 NAI4 与 Stable Diffusion WebUI 剥离为凭码下载的加密外置扩展包，主程序包不再内置 AI 插件及画师词库。"
 }
