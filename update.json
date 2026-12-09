@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.341",
-  "versionCode": 341,
+  "versionName": "1.0.342",
+  "versionCode": 342,
   "packageName": "dev.saicanvas.preview",
   "abi": "arm64-v8a",
   "minAndroidSdk": 24,
-  "publishedAt": "2026-12-09T15:20:00+08:00",
-  "downloadUrl": "https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.341/SAI-Create-Android-1.0.341-arm64.apk",
+  "publishedAt": "2026-12-09T16:08:00+08:00",
+  "downloadUrl": "https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.342/SAI-Create-Android-1.0.342-arm64.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.341/SAI-Create-Android-1.0.341-arm64.apk"
+    "https://ghfast.top/https://github.com/anjaymi/sai-create-android/releases/download/android-v1.0.342/SAI-Create-Android-1.0.342-arm64.apk"
   ],
-  "size": 44843861,
-  "sha256": "75cf9177b9698d053e4aaf8f948bc4d032022716cca5a640fd2108a381869591",
-  "changelog": "1. 更新弹窗新增「忽略此版本」按钮与可滚动「更新说明」卡片，并显示安装包大小。\n2. 新增非打扰更新提醒：启动避让或点击「稍后」后，画廊顶部栏显示「新版本」入口，设置图标显示红点、设置「备份恢复」栏显示「新」徽标。\n3. 包含 1.0.340 外置加密 AI 插件（NAI4 / SD WebUI 凭码下载，主包 0 内置 AI 资源）。"
+  "size": 44909397,
+  "sha256": "8f2545aab04ec5be2de779f1cd94212272643490d51abfb96737e8a280dd68b4",
+  "changelog": "1. 修复无限参考画布左下角快捷弹窗（以及紧凑浮窗下的左上角分组/.pur 弹窗）越出浮窗边界后点击无反应的问题。\n2. 为参考画布快捷弹窗补充全屏轻点关闭遮罩与压感笔/触控 UI 命中隔离。\n3. 包含 1.0.341 应用内更新弹窗「忽略此版本」、画廊/设置红点角标与 1.0.340 外置加密 AI 插件分离。"
 }
